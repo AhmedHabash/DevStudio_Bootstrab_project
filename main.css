@@ -1,0 +1,129 @@
+.navbar {
+  background-color: #1a1a2e;
+}
+.navbar button {
+    color: #1a1a2e;
+}
+.navbar svg {
+    color: aliceblue;
+    font-size: 40px;
+    outline: 0;
+    border: 0;
+}
+
+
+.land {
+  background-image: url(./images/GettyImages-928738926.webp);
+  /* الـ hero section */
+
+  height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+}
+
+.card img {
+  width: 50px;
+  height: 50px;
+}
+.about img {
+  width: 400px;
+  height: 200px;
+}
+.footer {
+  background-color: #212529;
+  color: aliceblue;
+}
+.footer .social-icons svg.face ,svg.fa-linkedin , svg.fa-twitter {
+  color: #0a66c2;
+  font-size: 30px;
+  margin: 5px 10px;
+  transition: transform 0.3s ease-out;
+  cursor: pointer;
+}
+.footer .social-icons svg.fa-square-instagram {
+  color: #6f42c1;
+  font-size: 30px;
+  margin: 5px 10px;
+  transition: transform 0.3s ease-out;
+  cursor: pointer;
+}
+.footer .social-icons svg:hover {
+  transform: translateY(-10px);
+}
+
+.service .one svg {
+  color: #0a66c2;
+  font-size: 30px;
+  font-weight: bold;
+  padding-top: 20px;
+  margin: auto;
+}
+.service .two svg {
+  color: #6f42c1;
+
+  font-size: 30px;
+  font-weight: bold;
+  padding-top: 20px;
+  margin: auto;
+}
+.service .two .btn{
+    background-color: #6f42c1;
+}
+.service .three svg {
+  color: #198754;
+  font-size: 30px;
+  font-weight: bold;
+  padding-top: 20px;
+  margin: auto;
+}
+.service .three .btn{
+    background-color:#198754 ;
+}
+/* // icons clients */
+.icons .one svg {
+    color: #0a66c2;
+    margin: auto;
+    font-size: 40px;
+    padding-top: 10px;
+}
+.icons .two svg {
+    color: #6f42c1;
+    margin: auto;
+    font-size: 40px;
+    padding-top: 10px;
+}
+.icons .three svg {
+    color: #198754;
+    margin: auto;
+    font-size: 40px;
+    padding-top: 10px;
+}
+.icons .four svg {
+ 
+    font-size: 40px;
+    padding-top: 10px;
+}
+/* icons clients */
+
+.collapse{
+  position: relative;
+}
+#alert-container{
+  position: absolute;
+  width: 50%;
+  height: 300px;
+  top: 0;
+  transform: translateX(50%)
+}
+
+#alert-container input {
+  width: 90%;
+  margin: 10px auto;
+  border: 0;
+  outline: 0;
+
+  height: 30px;
+  display: block;
+}
